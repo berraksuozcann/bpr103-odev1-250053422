@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iletisim – Mavi Dalga Kafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-ic">
+      <a href="index.html" class="logo">Mavi Dalga Kafe</a>
+      <button class="menu-buton">☰ Sayfalar</button>
+      <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="menu.html" class="sepet-link">Menu</a>
+        <a href="hakkimizda.html">Hakkimizda</a>
+        <a href="iletisim.html" class="aktif">Iletisim</a>
+      </nav>
+      <button class="tema-buton">Koyu tema</button>
+    </div>
+  </header>
+
+  <main class="konteyner">
+    <h1>Iletisim ve Masa Ayirtma</h1>
+
+    <section>
+      <h2>Iletisim bilgileri</h2>
+      <p>Adres: Alanya Sahil Yolu No:42, Alanya/Antalya</p>
+      <p>Telefon: <a href="tel:+902421234567">+90 242 123 45 67</a></p>
+      <p>E-posta: <a href="mailto:info@mavidalgakafe.com">info@mavidalgakafe.com</a></p>
+      <p>Calisma saatleri: 08:00 - 23:00</p>
+    </section>
+
+    <section>
+      <h2>Masa ayirt</h2>
+      <ul class="hata-listesi"></ul>
+      <form id="rezervasyon-formu">
+        <div class="form-grup">
+          <label for="adSoyad">Ad Soyad</label>
+          <input type="text" id="adSoyad" name="adSoyad" required>
+        </div>
+        <div class="form-grup">
+          <label for="eposta">E-posta</label>
+          <input type="email" id="eposta" name="eposta" required>
+        </div>
+        <div class="form-grup">
+          <label for="tarih">Tarih</label>
+          <input type="date" id="tarih" name="tarih" required>
+        </div>
+        <div class="form-grup">
+          <label for="kisiSayisi">Kisi sayisi</label>
+          <input type="number" id="kisiSayisi" name="kisiSayisi" min="1" max="12" required>
+        </div>
+        <div class="form-grup">
+          <label for="not">Not (istege bagli)</label>
+          <textarea id="not" name="not" maxlength="200"></textarea>
+          <p class="sayac">0 / 200</p>
+        </div>
+        <div class="form-grup">
+          <input type="checkbox" id="onay" name="onay" required>
+          <label for="onay">Kisisel verilerimin rezervasyon icin kullanilmasini kabul ediyorum.</label>
+        </div>
+        <button type="submit">Talep gonder</button>
+      </form>
+      <p class="onay-mesaj"></p>
+    </section>
+
+    <section class="talepler">
+      <h2>Son taleplerim</h2>
+      <div class="talepler-listesi"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="konteyner">
+      <p>Alanya Sahil Yolu No:42, Alanya/Antalya</p>
+      <p>Calisma saatleri: 08:00 - 23:00</p>
+      <p class="kimlik">BPR103 Odev 1 | BERRAK SU ÖZCAN | 250053422</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/iletisim.js"></script>
+</body>
+</html>

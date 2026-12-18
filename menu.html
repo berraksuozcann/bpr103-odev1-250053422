@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu – Mavi Dalga Kafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-ic">
+      <a href="index.html" class="logo">Mavi Dalga Kafe</a>
+      <button class="menu-buton">☰ Sayfalar</button>
+      <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="menu.html" class="aktif sepet-link">Menu</a>
+        <a href="hakkimizda.html">Hakkimizda</a>
+        <a href="iletisim.html">Iletisim</a>
+      </nav>
+      <button class="tema-buton">Koyu tema</button>
+    </div>
+  </header>
+
+  <main class="konteyner">
+    <h1>Menu</h1>
+
+    <div class="filtreler">
+      <button class="filtre-buton" data-kategori="tumu">Tumu</button>
+      <button class="filtre-buton" data-kategori="kahve">Kahve</button>
+      <button class="filtre-buton" data-kategori="soguk-icecek">Soguk Icecek</button>
+      <button class="filtre-buton" data-kategori="tatli">Tatli</button>
+      <button class="filtre-buton" data-kategori="atistirmalik">Atistirmalik</button>
+      <button class="vejetaryen-buton">Yalnizca vejetaryen</button>
+    </div>
+
+    <label for="arama">Urun ara:</label>
+    <input type="search" id="arama" class="arama-kutusu" placeholder="Ad veya aciklama...">
+
+    <p class="ozet"></p>
+
+    <div class="menu-duzen">
+      <div class="urun-grid"></div>
+      <aside class="sepet">
+        <h2>Sepet</h2>
+        <div class="sepet-icerik"></div>
+        <p class="uyari"></p>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="konteyner">
+      <p>Alanya Sahil Yolu No:42, Alanya/Antalya</p>
+      <p>Calisma saatleri: 08:00 - 23:00</p>
+      <p class="kimlik">BPR103 Odev 1 | BERRAK SU ÖZCAN |250053422</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/menu.js"></script>
+</body>
+</html>
